@@ -42,7 +42,7 @@ student-management-system-java/
 ## 🚀 Getting Started
 
 ### Prerequisites
-- JDK 17 or higher installed
+- JDK 17 or latest
 
 ### Clone the Repository
 ```bash
